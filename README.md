@@ -114,3 +114,7 @@ No updates after 2016:
 
 * https://github.com/pirapira/fp-ethereum - a collection of links related to function programming for Ethereum
 * [Smart Contract Languages Development to Follow](https://blog.comae.io/smart-contract-languages-development-to-follow-992e30774b39) - a post by Matt Suiche, Comae (Dec 2017)
+
+# Quantova
+
+* [Quanta](https://github.com/Quantova/Quanta-Smart-Contract-language) - a statically typed smart contract language with native post quantum signature verification, compiled to the Quantova virtual machine (QVM)
