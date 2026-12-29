@@ -110,6 +110,8 @@ No updates after 2016:
 * [Solang](https://github.com/hyperledger-labs/solang) - a new Solidity compiler written in rust which uses llvm as the compiler backend. [Solang](https://solang.readthedocs.io/en/latest/) targets Substrate, Solana, ewasm, and Sawtooth. It is source compatible with Solidity 0.7
 * [Convex Lisp](https://convex.world/cvm/data-types) - a Clojure-inspired decentralised smart contract language (ConvexVM)
 
+* [Quanta](https://github.com/Quantova/Quanta-Smart-Contract-language) - a statically typed smart contract language with built in ML-DSA and SLH-DSA post quantum signature verification where reentrancy, overflow, forged authorization and front running fail to compile (Quantova)
+
 # Other links
 
 * https://github.com/pirapira/fp-ethereum - a collection of links related to function programming for Ethereum
